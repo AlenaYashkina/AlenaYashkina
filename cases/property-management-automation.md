@@ -60,7 +60,7 @@ The team needed a repeatable way to share rental listings across many Telegram c
 - Distinguished successful sends from messages subsequently removed by moderators; reviewed errors and adjusted scheduling where necessary.
 - Kept the responsible account and the posting queue under human control. No claim of guaranteed bookings or conversion uplift.
 
-This is a **separate publishing process**, not part of the guest-message archive. Public examples omit chat IDs, account details and production logs.
+This is a **separate publishing process**, not part of the guest-message archive. Public examples omit chat IDs, account details and production logs. [Read the standalone rule-aware publishing case, with an offline example](telegram-autoposter.md).
 
 ## My contribution and boundaries
 
