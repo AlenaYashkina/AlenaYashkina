@@ -53,7 +53,14 @@ An HTML reporting tool imports booking CSV data, calculates the owner's share wh
 
 ### Scheduled Telegram listings
 
-I also built a scheduler with controls for posting channels, apartments, listing text, photos and the publication queue, plus background operation and restart handling. This is a **separate publishing process**, not part of the guest-message archive.
+The team needed a repeatable way to share rental listings across many Telegram communities without violating the individual community rules. I designed and built an AI-assisted scheduler with controls for destination chats, apartment listings, text, photos and the publishing queue, plus background operation and restart handling.
+
+- Collected and structured public posting rules, including per-chat and per-listing frequency limits, media requirements and restrictions on duplicate posts.
+- Piloted the workflow with a small set of chats, logged outcomes and expanded only after testing.
+- Distinguished successful sends from messages subsequently removed by moderators; reviewed errors and adjusted scheduling where necessary.
+- Kept the responsible account and the posting queue under human control. No claim of guaranteed bookings or conversion uplift.
+
+This is a **separate publishing process**, not part of the guest-message archive. Public examples omit chat IDs, account details and production logs.
 
 ## My contribution and boundaries
 
