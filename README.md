@@ -1,53 +1,36 @@
 # Alena Yashkina
 
-**Business Process Automation · AI-assisted Tools · Operations & Integrations**  
-Batumi, Georgia · Remote opportunities  
-[Email](mailto:alenaiashkina1@gmail.com) · [Telegram](https://t.me/alena_yashkina)
+**Business Operations · Project Coordination · AI-assisted Workflow Automation**
 
-I design workflows and build practical automation tools for real business operations. My background combines **project coordination, client-facing operations, procurement and logistics** with **AI-assisted software development**. I work from a business problem through data structure, implementation, integration, debugging and verification.
+Batumi, Georgia · Open to remote roles · [LinkedIn](https://www.linkedin.com/in/alena-yashkina/) · [Email](mailto:alenaiashkina1@gmail.com)
 
-I use AI coding assistants to create and improve code. My value is **designing and delivering working systems**, not claiming that I hand-code everything.
+I turn repetitive business processes into practical, more reliable workflows. My background spans project coordination, procurement, technical lighting and property operations. I use AI coding assistants to build, test and improve tools that solve real operational problems.
 
-## Operational systems I've built
+My strength is identifying what can be automated, defining the workflow, testing it against real scenarios, and making it useful to the team. I am an operations specialist who uses AI-assisted coding, rather than a traditional software engineer.
 
-### [Connected property-management workspace — Supabase, ChatGPT & Jira](cases/property-management-automation.md)
+## Selected projects
 
-A working set of tools for coordinating rentals, guest communication, property records and tasks:
+| Project | Business problem and solution |
+| --- | --- |
+| [**Cluster Forge**](https://github.com/AlenaYashkina/cluster-forge) | Thousands of field photos needed classification. A human-in-the-loop interface uses CLIP similarity suggestions; uncertain images stay in the review queue. [Interface preview](https://github.com/AlenaYashkina/cluster-forge#preview). |
+| [**Photo Report Generator**](https://github.com/AlenaYashkina/photo-report-generator) | Automated the repetitive work of organizing, labeling and laying out photos into PowerPoint reports. Large reporting workflows that previously took months could be completed in about a week, by my estimate. [Synthetic PDF example](https://github.com/AlenaYashkina/photo-report-generator/blob/main/docs/synthetic-report-preview.pdf). |
+| [**Telegram Media Loader**](https://github.com/AlenaYashkina/tg_media_loader) | Collects media into date- and album-based folders, tracks metadata in SQLite, and prevents duplicates on repeat runs. Includes an offline demo. |
+| [**RentGram**](https://github.com/AlenaYashkina/rent_gram) | Extracts structured apartment listings from Telegram posts using a local LLM, normalizes prices and filters duplicates. [Demo with synthetic data](https://rent-gram.netlify.app/). |
+| [**Connected property operations**](cases/property-management-automation.md) | A workflow connecting property records, guest communication and Jira tasks, with expense reporting and rule-aware scheduled publishing. Anonymized case study; production data is not shared. |
 
-- **Structured operational database (Supabase):** apartments, contacts, bookings, payment references, utilities, channel listings and linked Telegram conversations.
-- **ChatGPT as a working interface:** connected plugins retrieve apartment details and message history, identify new guest requests, and help prepare replies for staff review.
-- **Jira workflows and Forge integration:** custom property selection linked to Supabase; task assignments, incidents, priorities, follow-ups, and automation.
-- **Expenses and owner reporting:** Google Sheets / Apps Script interfaces for costs and staff reimbursements; booking import, owner-share and exchange-rate calculations, PDF reports.
-- **Scheduled Telegram listings:** management of destination chats, properties, text, photos and a publication queue, including background execution and recovery.
+## Operations and project experience
 
-The case describes real workflows using **anonymized examples**, without disclosing guest or company information. Booking imports are reconciled from provider exports because an integration API has not been made available to the team; I do not claim real-time synchronization.
+- **Property operations (since August 2026):** digital workflows for reservations, listings, guest requests, task tracking, expense reporting and distribution across booking platforms. Built tools to reduce manual work and support operational decisions.
+- **Architectural lighting (2016–2026, with career breaks):** coordinated projects, suppliers, designers and installers; prepared quotations and lighting calculations; worked with procurement, logistics and project budgets.
+- **Automation:** designed AI-assisted photo classification, media collection and report generation; piloted, logged and refined rule-aware publishing workflows.
 
-### Architectural lighting projects · 9 years, remote
+## How I work
 
-Coordinated lighting projects, installers and client communication, as well as sales, purchasing, logistics, lighting calculations and technical documentation. Used this domain knowledge to build a photo-reporting workflow for large collections of installation and maintenance photographs.
+Understand the problem → map the process → build a small pilot → test and log errors → refine → scale.
 
-## Selected public projects
+**Tools:** Jira, Excel, Google Sheets, Supabase, Telegram, GitHub, AutoCAD, DIALux, and AI coding assistants. Familiar with API, JSON and database concepts. I use AI to implement code and validate the results.
 
-### [RentGram — Telegram real-estate listings with a local LLM](https://github.com/AlenaYashkina/rent_gram)
-[Live demo](https://rent-gram.netlify.app/) · [Repository](https://github.com/AlenaYashkina/rent_gram)
+**Education:** BSc, Lighting Engineering and Light Sources, Moscow Power Engineering Institute (2016). Java programming coursework.  
+**Languages:** Russian (native), English (B2 self-assessed).
 
-Collects Telegram listing posts, uses a local LLM to extract property details and prices, removes duplicates, normalizes currencies, and presents searchable/filterable listings. The public demo contains **synthetic data**.
-
-### [Cluster Forge — assisted photo classification](https://github.com/AlenaYashkina/cluster-forge)
-[Preview](https://github.com/AlenaYashkina/cluster-forge#preview) · [Repository](https://github.com/AlenaYashkina/cluster-forge)
-
-Human-in-the-loop sorting for large photo archives: manual examples, CLIP similarity suggestions and automatic movement only when confidence is sufficient; uncertain photos remain for review.
-
-### [Photo Report Generator](https://github.com/AlenaYashkina/photo-report-generator) + [Telegram Media Loader](https://github.com/AlenaYashkina/tg_media_loader)
-
-A complementary workflow: download and deduplicate Telegram media, organize it by message date, then process, label and group photographs by site and work stage into **PowerPoint reports**. The projects originated from real lighting operations.
-
-## Skills and approach
-
-**Workflow design and delivery:** translating operational requirements into processes, data structures, integrations, interfaces and verifiable outcomes; project and task coordination, client communication, procurement and logistics.
-
-**Tools:** Supabase, Jira / Forge, Telegram / Telethon, Google Sheets / Apps Script, Git / GitHub, JSON, APIs, local LLMs (Ollama, LM Studio), and **AI-assisted development with ChatGPT, Claude, Codex and Claude Code**. Earlier engineering tools include AutoCAD and DIALux.
-
-**Education:** BSc in Lighting Engineering, Moscow Power Engineering Institute (2016); Java / Spring / Hibernate / SQL course (2023). **English:** conversational.
-
-[Technical verification and reproducibility](cases/technical-verification.md) · [Email](mailto:alenaiashkina1@gmail.com) · [Telegram @alena_yashkina](https://t.me/alena_yashkina)
+[Technical verification and reproducibility notes](cases/technical-verification.md) · [LinkedIn](https://www.linkedin.com/in/alena-yashkina/)
